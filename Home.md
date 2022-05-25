@@ -8,3 +8,8 @@ https://ogn.cloud#tsk=https://raw.githubusercontent.com/Moellair/DM_LD22/main/cl
 Standard:
 
 https://ogn.cloud#tsk=https://raw.githubusercontent.com/Moellair/DM_LD22/main/std.tsk&lst=https://raw.githubusercontent.com/Moellair/DM_LD22/main/std.txt
+
+18m:
+
+https://ogn.cloud#tsk=https://raw.githubusercontent.com/Moellair/DM_LD22/main/18m.tsk&lst=https://raw.githubusercontent.com/Moellair/DM_LD22/main/18m.txt
+
