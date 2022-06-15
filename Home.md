@@ -11,5 +11,5 @@ https://ogn.cloud#tsk=https://raw.githubusercontent.com/Moellair/DM_LD22/main/st
 
 18m:
 
-https://ogn.cloud#tsk=https://raw.githubusercontent.com/Moellair/DM_LD22/main/15m.tsk&lst=https://raw.githubusercontent.com/Moellair/DM_LD22/main/15m.txt
+https://ogn.cloud#tsk=https://raw.githubusercontent.com/Moellair/DM_LD22/main/15m8.tsk&lst=https://raw.githubusercontent.com/Moellair/DM_LD22/main/15m.txt
 
