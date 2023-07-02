@@ -5,6 +5,9 @@ Clubklasse:
 
 https://ogn.cloud#tsk=https://raw.githubusercontent.com/Moellair/WWGC2023/main/club.tsk&lst=https://raw.githubusercontent.com/Moellair/WWGC2023/main/club.txt
 
+https://glidertracker.de#tsk=https://raw.githubusercontent.com/Moellair/WWGC2023/main/club.tsk&lst=https://raw.githubusercontent.com/Moellair/WWGC2023/main/club.txt
+
+
 Standard:
 
 https://ogn.cloud#tsk=https://raw.githubusercontent.com/Moellair/WWGC2023/main/std.tsk&lst=https://raw.githubusercontent.com/Moellair/WWGC2023/main/std.txt
