@@ -17,7 +17,7 @@ https://glidertracker.de#tsk=https://raw.githubusercontent.com/Moellair/WWGC2023
 
 18m:
 
-https://ogn.cloud#tsk=https://raw.githubusercontent.com/Moellair/WWGC2023/main/18m.tsk&lst=https://raw.githubusercontent.com/Moellair/WWGC2023/main/18m_1.txt
+https://ogn.cloud#tsk=https://raw.githubusercontent.com/Moellair/WWGC2023/main/18m.tsk&lst=https://raw.githubusercontent.com/Moellair/WWGC2023/main/18.txt
 
-https://glidertracker.de#tsk=https://raw.githubusercontent.com/Moellair/WWGC2023/main/18m.tsk&lst=https://raw.githubusercontent.com/Moellair/WWGC2023/main/18m_1.txt
+https://glidertracker.de#tsk=https://raw.githubusercontent.com/Moellair/WWGC2023/main/18m.tsk&lst=https://raw.githubusercontent.com/Moellair/WWGC2023/main/18.txt
 
