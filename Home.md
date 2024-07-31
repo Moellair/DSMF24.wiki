@@ -19,5 +19,5 @@ https://glidertracker.de#tsk=https://raw.githubusercontent.com/Moellair/DSMF24/m
 
 https://ogn.cloud#tsk=https://raw.githubusercontent.com/Moellair/DSMF24/main/18.tsk&lst=https://raw.githubusercontent.com/Moellair/DSMF24/main/18m.txt
 
-https://glidertracker.de#tsk=https://raw.githubusercontent.com/DSMF24/main/18.tsk&lst=https://raw.githubusercontent.com/Moellair/DSMF24/main/18m.txt
+https://glidertracker.de#tsk=https://raw.githubusercontent.com/Moellair/DSMF24/main/18.tsk&lst=https://raw.githubusercontent.com/Moellair/DSMF24/main/18m.txt
 
