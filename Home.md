@@ -1,4 +1,4 @@
-Welcome to the DM_LD22 wiki!
+Welcome to the DM_EDRL24 wiki!
 
 
 Clubklasse:
